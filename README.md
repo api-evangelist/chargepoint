@@ -90,26 +90,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Chargepoint Domain Security](https://apis.io/security/chargepoint/chargepoint-domain-security/)
-- [Chargepoint Trust Center](https://apis.io/security/chargepoint/chargepoint-trust-center/)
+- [ChargePoint Domain Security](https://apis.io/security/chargepoint/chargepoint-domain-security/)
+- [ChargePoint Trust Center](https://apis.io/security/chargepoint/chargepoint-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Chargepoint Plans](https://apis.io/plans/chargepoint/chargepoint-plans/)
+- [ChargePoint Plans](https://apis.io/plans/chargepoint/chargepoint-plans/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Chargepoint Rate Limits](https://apis.io/rate-limits/chargepoint/chargepoint-rate-limits/)
+- [ChargePoint Rate Limits](https://apis.io/rate-limits/chargepoint/chargepoint-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Chargepoint Finops](https://apis.io/finops/chargepoint/chargepoint-finops/)
+- [ChargePoint Finops](https://apis.io/finops/chargepoint/chargepoint-finops/)
 
 ## Where to find this API
 
@@ -120,22 +120,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://na.chargepoint.com/UI/s3docs/docs/help/SetupWebServicesAPI.pdf)
 - [API reference](https://docs.chargepoint.com/ref-docs-sec/content/pdfs/4-software/api/cp_api5.1.pdf)
 - [Blog](https://www.chargepoint.com/blog)
+- [Compliance](https://trust.chargepoint.com/)
 - [Terms of service](https://na.chargepoint.com/terms_web)
+- [Privacy policy](https://na.chargepoint.com/privacy_policy)
 - [GitHub](https://github.com/ChargePoint)
 - [Status](https://chargepoint-fleet-telematics.statuspage.io/)
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 53.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 64.3 |
-| Access clarity | 26.3 |
+| Access clarity | 29.8 |
 
 **Agent readiness 3.1** — human-only
 
@@ -160,8 +162,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 17.2** — Energy & Utilities
+**Regulatory alignment 12.3** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chargepoint/](https://apis.io/providers/chargepoint/).
 
